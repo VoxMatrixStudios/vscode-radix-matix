@@ -2,6 +2,20 @@
 
 Todos los cambios notables de la extensión se documentan en este archivo.
 
+## [2.3.0] - 2026-12-30
+
+### Cambiado
+
+- **Extensión de archivo oficial: `.rxm`** (en reemplazo de `.rm`) en `package.json` y `README.md`.
+- **Paquete ~3× más ligero (1.23 MB → 414 KB):** se eliminaron los PNG duplicados y sin uso (`icons/icon.png` e `icons/rm-icon.png`).
+- **IntelliSense simplificado y en caché:** el catálogo (122 elementos) se extrajo a `catalogo.json` y `extension.js` se redujo de 224 a 94 líneas.
+
+### Añadido
+
+- Soporte para cabecera v3 (`#! version X.Y`) en el resaltado de sintaxis.
+- Detección de `#! modulo` en `extension.js` compatible con líneas en blanco y comentarios `//` de la cabecera v3.
+- Exclusión de `__pycache__/` y `*.pyc` en `.gitignore` y `.vscodeignore`.
+
 ## [2.2.5] - 2026-11-11
 
 ### Añadido
