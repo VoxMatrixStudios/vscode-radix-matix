@@ -4,17 +4,18 @@ Todos los cambios notables de la extensión se documentan en este archivo.
 
 ## [2.3.0] - 2026-12-30
 
-### Cambiado
-
-- **Extensión de archivo oficial: `.rxm`** (en reemplazo de `.rm`) en `package.json` y `README.md`.
-- **Paquete ~3× más ligero (1.23 MB → 414 KB):** se eliminaron los PNG duplicados y sin uso (`icons/icon.png` e `icons/rm-icon.png`).
-- **IntelliSense simplificado y en caché:** el catálogo (122 elementos) se extrajo a `catalogo.json` y `extension.js` se redujo de 224 a 94 líneas.
-
 ### Añadido
 
 - Soporte para cabecera v3 (`#! version X.Y`) en el resaltado de sintaxis.
 - Detección de `#! modulo` en `extension.js` compatible con líneas en blanco y comentarios `//` de la cabecera v3.
+- Resaltado, sangría automática y autocompletado para **Radix Matix v3.0**: `intentar`/`capturar`/`finalmente`, `segun`/`caso`/`defecto`, `lanzar`/`afirmar`, diccionarios (`claves`, `valores`, `pares`, `obtener`, `limpiar`), conjuntos (`conjunto`, `union`, `interseccion`, `diferencia`, `a_lista`) y funciones de texto/lista (`mayusculas`, `minusculas`, `reemplazar`, `dividir`, `recortar`, `subtexto`, `unir`, `insertar`, `invertir`, `sublista`) con sus equivalentes en inglés.
 - Exclusión de `__pycache__/` y `*.pyc` en `.gitignore` y `.vscodeignore`.
+
+### Cambiado
+
+- **Extensión de archivo oficial: `.rxm`** (en reemplazo de `.rm`) en `package.json` y `README.md`.
+- **Paquete ~3× más ligero (1.23 MB → 414 KB):** se eliminaron los PNG duplicados y sin uso (`icons/icon.png` e `icons/rm-icon.png`).
+- **IntelliSense simplificado y en caché:** el catálogo se extrajo a `catalogo.json` y `extension.js` se redujo de 224 a 94 líneas.
 
 ## [2.2.5] - 2026-11-11
 

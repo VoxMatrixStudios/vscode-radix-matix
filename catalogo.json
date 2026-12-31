@@ -659,6 +659,240 @@
       "kind": "Keyword",
       "detail": "default:",
       "doc": "Default branch at the end of match (v3)."
+    },
+    {
+      "label": "claves",
+      "kind": "Function",
+      "detail": "claves(d)",
+      "doc": "Devuelve una lista con las claves del diccionario (v3)."
+    },
+    {
+      "label": "keys",
+      "kind": "Function",
+      "detail": "keys(d)",
+      "doc": "Returns a list of the dictionary keys (v3)."
+    },
+    {
+      "label": "valores",
+      "kind": "Function",
+      "detail": "valores(d)",
+      "doc": "Devuelve una lista con los valores del diccionario (v3)."
+    },
+    {
+      "label": "values",
+      "kind": "Function",
+      "detail": "values(d)",
+      "doc": "Returns a list of the dictionary values (v3)."
+    },
+    {
+      "label": "pares",
+      "kind": "Function",
+      "detail": "pares(d)",
+      "doc": "Devuelve una lista de pares [clave, valor] (v3)."
+    },
+    {
+      "label": "pairs",
+      "kind": "Function",
+      "detail": "pairs(d)",
+      "doc": "Returns a list of [key, value] pairs (v3)."
+    },
+    {
+      "label": "obtener",
+      "kind": "Function",
+      "detail": "obtener(d, k, [defecto])",
+      "doc": "Obtiene un valor del diccionario o devuelve defecto/nada (v3)."
+    },
+    {
+      "label": "get",
+      "kind": "Function",
+      "detail": "get(d, k, [default])",
+      "doc": "Gets a dictionary value or returns default/null (v3)."
+    },
+    {
+      "label": "limpiar",
+      "kind": "Function",
+      "detail": "limpiar(coleccion)",
+      "doc": "Vacía una lista, diccionario o conjunto en el sitio (v3)."
+    },
+    {
+      "label": "clear",
+      "kind": "Function",
+      "detail": "clear(collection)",
+      "doc": "Empties a list, dictionary, or set in place (v3)."
+    },
+    {
+      "label": "conjunto",
+      "kind": "Function",
+      "detail": "conjunto([elementos])",
+      "doc": "Crea un conjunto ordenado sin duplicados (v3)."
+    },
+    {
+      "label": "set",
+      "kind": "Function",
+      "detail": "set([elements])",
+      "doc": "Creates an ordered set without duplicates (v3)."
+    },
+    {
+      "label": "union",
+      "kind": "Function",
+      "detail": "union(a, b)",
+      "doc": "Devuelve la unión de dos conjuntos (v3)."
+    },
+    {
+      "label": "interseccion",
+      "kind": "Function",
+      "detail": "interseccion(a, b)",
+      "doc": "Devuelve la intersección de dos conjuntos (v3)."
+    },
+    {
+      "label": "intersection",
+      "kind": "Function",
+      "detail": "intersection(a, b)",
+      "doc": "Returns the intersection of two sets (v3)."
+    },
+    {
+      "label": "diferencia",
+      "kind": "Function",
+      "detail": "diferencia(a, b)",
+      "doc": "Devuelve la diferencia entre dos conjuntos (v3)."
+    },
+    {
+      "label": "difference",
+      "kind": "Function",
+      "detail": "difference(a, b)",
+      "doc": "Returns the difference between two sets (v3)."
+    },
+    {
+      "label": "a_lista",
+      "kind": "Function",
+      "detail": "a_lista(conjunto)",
+      "doc": "Convierte un conjunto en una lista (v3)."
+    },
+    {
+      "label": "to_list",
+      "kind": "Function",
+      "detail": "to_list(set)",
+      "doc": "Converts a set to a list (v3)."
+    },
+    {
+      "label": "mayusculas",
+      "kind": "Function",
+      "detail": "mayusculas(texto)",
+      "doc": "Convierte el texto a mayúsculas (v3)."
+    },
+    {
+      "label": "upper",
+      "kind": "Function",
+      "detail": "upper(text)",
+      "doc": "Converts text to uppercase (v3)."
+    },
+    {
+      "label": "minusculas",
+      "kind": "Function",
+      "detail": "minusculas(texto)",
+      "doc": "Convierte el texto a minúsculas (v3)."
+    },
+    {
+      "label": "lower",
+      "kind": "Function",
+      "detail": "lower(text)",
+      "doc": "Converts text to lowercase (v3)."
+    },
+    {
+      "label": "reemplazar",
+      "kind": "Function",
+      "detail": "reemplazar(t, viejo, nuevo)",
+      "doc": "Reemplaza todas las apariciones en un texto (v3)."
+    },
+    {
+      "label": "replace",
+      "kind": "Function",
+      "detail": "replace(t, old, new)",
+      "doc": "Replaces all occurrences in text (v3)."
+    },
+    {
+      "label": "dividir",
+      "kind": "Function",
+      "detail": "dividir(t, [sep])",
+      "doc": "Divide un texto en una lista de partes (v3)."
+    },
+    {
+      "label": "split",
+      "kind": "Function",
+      "detail": "split(t, [sep])",
+      "doc": "Splits text into a list of parts (v3)."
+    },
+    {
+      "label": "recortar",
+      "kind": "Function",
+      "detail": "recortar(texto)",
+      "doc": "Quita espacios al inicio y al final (v3)."
+    },
+    {
+      "label": "trim",
+      "kind": "Function",
+      "detail": "trim(text)",
+      "doc": "Removes leading and trailing spaces (v3)."
+    },
+    {
+      "label": "subtexto",
+      "kind": "Function",
+      "detail": "subtexto(t, desde, hasta)",
+      "doc": "Extrae un trozo de texto con final incluido (v3)."
+    },
+    {
+      "label": "substring",
+      "kind": "Function",
+      "detail": "substring(t, start, end)",
+      "doc": "Extracts a substring with inclusive end (v3)."
+    },
+    {
+      "label": "unir",
+      "kind": "Function",
+      "detail": "unir(lista, sep)",
+      "doc": "Une una lista de textos con un separador (v3)."
+    },
+    {
+      "label": "join",
+      "kind": "Function",
+      "detail": "join(list, sep)",
+      "doc": "Joins a list of strings with a separator (v3)."
+    },
+    {
+      "label": "insertar",
+      "kind": "Function",
+      "detail": "insertar(lista, i, x)",
+      "doc": "Inserta un elemento en la posición i (v3)."
+    },
+    {
+      "label": "insert",
+      "kind": "Function",
+      "detail": "insert(list, i, x)",
+      "doc": "Inserts an element at position i (v3)."
+    },
+    {
+      "label": "invertir",
+      "kind": "Function",
+      "detail": "invertir(lista)",
+      "doc": "Devuelve una nueva lista en orden inverso (v3)."
+    },
+    {
+      "label": "reverse",
+      "kind": "Function",
+      "detail": "reverse(list)",
+      "doc": "Returns a new list in reverse order (v3)."
+    },
+    {
+      "label": "sublista",
+      "kind": "Function",
+      "detail": "sublista(l, desde, hasta)",
+      "doc": "Extrae una sublista con final incluido (v3)."
+    },
+    {
+      "label": "sublist",
+      "kind": "Function",
+      "detail": "sublist(l, start, end)",
+      "doc": "Extracts a sublist with inclusive end (v3)."
     }
   ],
   "medio": [
