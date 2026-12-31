@@ -2,13 +2,18 @@
 
 Todos los cambios notables de la extensión se documentan en este archivo.
 
+## [2.3.1] - 2026-12-30
+
+### Añadido
+
+- Resaltado, sangría automática y autocompletado para **Radix Matix v3.0**: `intentar`/`capturar`/`finalmente`, `segun`/`caso`/`defecto`, `lanzar`/`afirmar`, diccionarios (`claves`, `valores`, `pares`, `obtener`, `limpiar`), conjuntos (`conjunto`, `union`, `interseccion`, `diferencia`, `a_lista`) y funciones de texto/lista (`mayusculas`, `minusculas`, `reemplazar`, `dividir`, `recortar`, `subtexto`, `unir`, `insertar`, `invertir`, `sublista`) con sus equivalentes en inglés (149 elementos en módulo alto).
+
 ## [2.3.0] - 2026-12-30
 
 ### Añadido
 
 - Soporte para cabecera v3 (`#! version X.Y`) en el resaltado de sintaxis.
 - Detección de `#! modulo` en `extension.js` compatible con líneas en blanco y comentarios `//` de la cabecera v3.
-- Resaltado, sangría automática y autocompletado para **Radix Matix v3.0**: `intentar`/`capturar`/`finalmente`, `segun`/`caso`/`defecto`, `lanzar`/`afirmar`, diccionarios (`claves`, `valores`, `pares`, `obtener`, `limpiar`), conjuntos (`conjunto`, `union`, `interseccion`, `diferencia`, `a_lista`) y funciones de texto/lista (`mayusculas`, `minusculas`, `reemplazar`, `dividir`, `recortar`, `subtexto`, `unir`, `insertar`, `invertir`, `sublista`) con sus equivalentes en inglés.
 - Exclusión de `__pycache__/` y `*.pyc` en `.gitignore` y `.vscodeignore`.
 
 ### Cambiado
