@@ -563,6 +563,102 @@
       "kind": "Constant",
       "detail": "e = 2.71828...",
       "doc": "Constante matemática de Euler."
+    },
+    {
+      "label": "intentar",
+      "kind": "Keyword",
+      "detail": "intentar:",
+      "doc": "Inicia un bloque protegido para capturar errores (v3)."
+    },
+    {
+      "label": "try",
+      "kind": "Keyword",
+      "detail": "try:",
+      "doc": "Starts a protected block to catch errors (v3)."
+    },
+    {
+      "label": "capturar",
+      "kind": "Keyword",
+      "detail": "capturar error:",
+      "doc": "Captura un error de Radix Matix como texto (v3)."
+    },
+    {
+      "label": "catch",
+      "kind": "Keyword",
+      "detail": "catch error:",
+      "doc": "Catches a Radix Matix error as text (v3)."
+    },
+    {
+      "label": "finalmente",
+      "kind": "Keyword",
+      "detail": "finalmente:",
+      "doc": "Bloque que se ejecuta siempre al salir de intentar (v3)."
+    },
+    {
+      "label": "finally",
+      "kind": "Keyword",
+      "detail": "finally:",
+      "doc": "Block that always runs when leaving try (v3)."
+    },
+    {
+      "label": "lanzar",
+      "kind": "Function",
+      "detail": "lanzar(mensaje)",
+      "doc": "Lanza un error del programa con un mensaje de texto (v3)."
+    },
+    {
+      "label": "throw",
+      "kind": "Function",
+      "detail": "throw(message)",
+      "doc": "Throws a program error with a text message (v3)."
+    },
+    {
+      "label": "afirmar",
+      "kind": "Function",
+      "detail": "afirmar(cond, [mensaje])",
+      "doc": "Lanza un error si la condición booleana es falsa (v3)."
+    },
+    {
+      "label": "assert",
+      "kind": "Function",
+      "detail": "assert(cond, [message])",
+      "doc": "Throws an error if the boolean condition is false (v3)."
+    },
+    {
+      "label": "segun",
+      "kind": "Keyword",
+      "detail": "segun valor:",
+      "doc": "Compara un valor contra varios casos literales (v3)."
+    },
+    {
+      "label": "match",
+      "kind": "Keyword",
+      "detail": "match value:",
+      "doc": "Matches a value against several literal cases (v3)."
+    },
+    {
+      "label": "caso",
+      "kind": "Keyword",
+      "detail": "caso valor:",
+      "doc": "Rama de un bloque segun (v3)."
+    },
+    {
+      "label": "case",
+      "kind": "Keyword",
+      "detail": "case value:",
+      "doc": "Branch of a match block (v3)."
+    },
+    {
+      "label": "defecto",
+      "kind": "Keyword",
+      "detail": "defecto:",
+      "doc": "Rama por defecto al final de segun (v3)."
+    },
+    {
+      "label": "default",
+      "kind": "Keyword",
+      "detail": "default:",
+      "doc": "Default branch at the end of match (v3)."
     }
   ],
   "medio": [

@@ -16,7 +16,7 @@
   ],
   "onEnterRules": [
     {
-      "beforeText": "^\\s*(si|sino\\s+si|sino|mientras|para|cada|despues\\s+de|funcion|estructura|if|else\\s+if|else|while|for|every|after|func|struct)\\b.*:\\s*(//.*)?$",
+      "beforeText": "^\\s*(si|sino\\s+si|sino|mientras|para|cada|despues\\s+de|funcion|estructura|intentar|capturar|finalmente|segun|caso|defecto|if|else\\s+if|else|while|for|every|after|func|struct|try|catch|finally|match|case|default)\\b.*:\\s*(//.*)?$",
       "action": { "indent": "indent" }
     }
   ],
