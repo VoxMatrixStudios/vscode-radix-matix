@@ -1,0 +1,740 @@
+{
+  "alto": [
+    {
+      "label": "imprimir",
+      "kind": "Function",
+      "detail": "imprimir(mensaje)",
+      "doc": "Imprime un valor o texto en pantalla."
+    },
+    {
+      "label": "print",
+      "kind": "Function",
+      "detail": "print(message)",
+      "doc": "Prints a value or message to the screen."
+    },
+    {
+      "label": "leer",
+      "kind": "Function",
+      "detail": "leer(mensaje)",
+      "doc": "Lee una entrada del usuario desde la terminal."
+    },
+    {
+      "label": "input",
+      "kind": "Function",
+      "detail": "input(prompt)",
+      "doc": "Reads user input from the terminal."
+    },
+    {
+      "label": "ingresar",
+      "kind": "Function",
+      "detail": "ingresar(mensaje)",
+      "doc": "Alias pedagógico de leer."
+    },
+    {
+      "label": "enter",
+      "kind": "Function",
+      "detail": "enter(prompt)",
+      "doc": "Pedagogical alias for input."
+    },
+    {
+      "label": "despejar",
+      "kind": "Function",
+      "detail": "despejar(ecuacion, variable)",
+      "doc": "Despeja analíticamente una incógnita en una ecuación lineal."
+    },
+    {
+      "label": "solve",
+      "kind": "Function",
+      "detail": "solve(equation, variable)",
+      "doc": "Analytically solves for an unknown in a linear equation."
+    },
+    {
+      "label": "raiz",
+      "kind": "Function",
+      "detail": "raiz(numero, [indice])",
+      "doc": "Calcula la raíz de un número (por defecto cuadrada)."
+    },
+    {
+      "label": "root",
+      "kind": "Function",
+      "detail": "root(number, [index])",
+      "doc": "Calculates the root of a number (square root by default)."
+    },
+    {
+      "label": "potencia",
+      "kind": "Function",
+      "detail": "potencia(base, exponente)",
+      "doc": "Eleva la base al exponente dado."
+    },
+    {
+      "label": "power",
+      "kind": "Function",
+      "detail": "power(base, exponent)",
+      "doc": "Raises base to the specified exponent."
+    },
+    {
+      "label": "factorial",
+      "kind": "Function",
+      "detail": "factorial(n)",
+      "doc": "Calcula el factorial de un número entero positivo."
+    },
+    {
+      "label": "absoluto",
+      "kind": "Function",
+      "detail": "absoluto(x)",
+      "doc": "Devuelve el valor absoluto o módulo de un número."
+    },
+    {
+      "label": "abs",
+      "kind": "Function",
+      "detail": "abs(x)",
+      "doc": "Returns the absolute value or magnitude of a number."
+    },
+    {
+      "label": "fraccion",
+      "kind": "Function",
+      "detail": "fraccion(numerador, denominador)",
+      "doc": "Crea una fracción matemática exacta."
+    },
+    {
+      "label": "fraction",
+      "kind": "Function",
+      "detail": "fraction(numerator, denominator)",
+      "doc": "Creates an exact mathematical fraction."
+    },
+    {
+      "label": "aleatorio",
+      "kind": "Function",
+      "detail": "aleatorio(min, max)",
+      "doc": "Genera un número entero aleatorio dentro del rango."
+    },
+    {
+      "label": "random",
+      "kind": "Function",
+      "detail": "random(min, max)",
+      "doc": "Generates a random integer within the given range."
+    },
+    {
+      "label": "seno",
+      "kind": "Function",
+      "detail": "seno(x)",
+      "doc": "Seno de un ángulo en radianes."
+    },
+    {
+      "label": "sin",
+      "kind": "Function",
+      "detail": "sin(x)",
+      "doc": "Sine of an angle in radians."
+    },
+    {
+      "label": "coseno",
+      "kind": "Function",
+      "detail": "coseno(x)",
+      "doc": "Coseno de un ángulo en radianes."
+    },
+    {
+      "label": "cos",
+      "kind": "Function",
+      "detail": "cos(x)",
+      "doc": "Cosine of an angle in radians."
+    },
+    {
+      "label": "tangente",
+      "kind": "Function",
+      "detail": "tangente(x)",
+      "doc": "Tangente de un ángulo en radianes."
+    },
+    {
+      "label": "tan",
+      "kind": "Function",
+      "detail": "tan(x)",
+      "doc": "Tangent of an angle in radians."
+    },
+    {
+      "label": "log",
+      "kind": "Function",
+      "detail": "log(x, [base])",
+      "doc": "Logaritmo (base 10 por defecto)."
+    },
+    {
+      "label": "ln",
+      "kind": "Function",
+      "detail": "ln(x)",
+      "doc": "Logaritmo natural (base e)."
+    },
+    {
+      "label": "promedio",
+      "kind": "Function",
+      "detail": "promedio(lista)",
+      "doc": "Calcula la media aritmética de una lista."
+    },
+    {
+      "label": "mean",
+      "kind": "Function",
+      "detail": "mean(list)",
+      "doc": "Calculates arithmetic mean of a list."
+    },
+    {
+      "label": "mediana",
+      "kind": "Function",
+      "detail": "mediana(lista)",
+      "doc": "Calcula el valor central de una lista ordenada."
+    },
+    {
+      "label": "median",
+      "kind": "Function",
+      "detail": "median(list)",
+      "doc": "Calculates median value of a sorted list."
+    },
+    {
+      "label": "moda",
+      "kind": "Function",
+      "detail": "moda(lista)",
+      "doc": "Encuentra el valor más frecuente en una lista."
+    },
+    {
+      "label": "mode",
+      "kind": "Function",
+      "detail": "mode(list)",
+      "doc": "Finds most frequent value in a list."
+    },
+    {
+      "label": "frecuencia",
+      "kind": "Function",
+      "detail": "frecuencia(lista)",
+      "doc": "Genera la tabla de frecuencias de los elementos."
+    },
+    {
+      "label": "frequency",
+      "kind": "Function",
+      "detail": "frequency(list)",
+      "doc": "Generates frequency table for elements."
+    },
+    {
+      "label": "suma",
+      "kind": "Function",
+      "detail": "suma(lista)",
+      "doc": "Suma todos los elementos de una lista."
+    },
+    {
+      "label": "sum",
+      "kind": "Function",
+      "detail": "sum(list)",
+      "doc": "Sums all elements of a list."
+    },
+    {
+      "label": "minimo",
+      "kind": "Function",
+      "detail": "minimo(lista)",
+      "doc": "Obtiene el valor mínimo de una lista."
+    },
+    {
+      "label": "min",
+      "kind": "Function",
+      "detail": "min(list)",
+      "doc": "Gets minimum value in a list."
+    },
+    {
+      "label": "maximo",
+      "kind": "Function",
+      "detail": "maximo(lista)",
+      "doc": "Obtiene el valor máximo de una lista."
+    },
+    {
+      "label": "max",
+      "kind": "Function",
+      "detail": "max(list)",
+      "doc": "Gets maximum value in a list."
+    },
+    {
+      "label": "rango",
+      "kind": "Function",
+      "detail": "rango(inicio, fin, [paso])",
+      "doc": "Genera una secuencia aritmética de números."
+    },
+    {
+      "label": "range",
+      "kind": "Function",
+      "detail": "range(start, end, [step])",
+      "doc": "Generates an arithmetic progression."
+    },
+    {
+      "label": "agregar",
+      "kind": "Function",
+      "detail": "agregar(lista, elemento)",
+      "doc": "Añade un nuevo elemento al final de la lista."
+    },
+    {
+      "label": "append",
+      "kind": "Function",
+      "detail": "append(list, item)",
+      "doc": "Appends a new item to end of list."
+    },
+    {
+      "label": "longitud",
+      "kind": "Function",
+      "detail": "longitud(coleccion)",
+      "doc": "Devuelve la cantidad de elementos o caracteres."
+    },
+    {
+      "label": "length",
+      "kind": "Function",
+      "detail": "length(collection)",
+      "doc": "Returns number of items or characters."
+    },
+    {
+      "label": "len",
+      "kind": "Function",
+      "detail": "len(collection)",
+      "doc": "Alias for length."
+    },
+    {
+      "label": "quitar",
+      "kind": "Function",
+      "detail": "quitar(lista, indice)",
+      "doc": "Elimina el elemento en el índice indicado."
+    },
+    {
+      "label": "remove",
+      "kind": "Function",
+      "detail": "remove(list, index)",
+      "doc": "Removes item at given index."
+    },
+    {
+      "label": "contiene",
+      "kind": "Function",
+      "detail": "contiene(coleccion, elemento)",
+      "doc": "Verifica si el elemento está en la colección."
+    },
+    {
+      "label": "contains",
+      "kind": "Function",
+      "detail": "contains(collection, item)",
+      "doc": "Checks if item exists in collection."
+    },
+    {
+      "label": "copiar",
+      "kind": "Function",
+      "detail": "copiar(lista)",
+      "doc": "Crea una copia independiente de la lista."
+    },
+    {
+      "label": "copy",
+      "kind": "Function",
+      "detail": "copy(list)",
+      "doc": "Creates an independent copy of list."
+    },
+    {
+      "label": "ordenar",
+      "kind": "Function",
+      "detail": "ordenar(lista)",
+      "doc": "Ordena los elementos de menor a mayor."
+    },
+    {
+      "label": "sort",
+      "kind": "Function",
+      "detail": "sort(list)",
+      "doc": "Sorts elements in ascending order."
+    },
+    {
+      "label": "entero",
+      "kind": "Function",
+      "detail": "entero(x)",
+      "doc": "Convierte un valor a entero."
+    },
+    {
+      "label": "int",
+      "kind": "Function",
+      "detail": "int(x)",
+      "doc": "Converts a value to integer."
+    },
+    {
+      "label": "decimal",
+      "kind": "Function",
+      "detail": "decimal(x)",
+      "doc": "Convierte un valor a número decimal."
+    },
+    {
+      "label": "float",
+      "kind": "Function",
+      "detail": "float(x)",
+      "doc": "Converts a value to float."
+    },
+    {
+      "label": "texto",
+      "kind": "Function",
+      "detail": "texto(x)",
+      "doc": "Convierte un valor a texto."
+    },
+    {
+      "label": "str",
+      "kind": "Function",
+      "detail": "str(x)",
+      "doc": "Converts a value to string."
+    },
+    {
+      "label": "si",
+      "kind": "Keyword",
+      "detail": "si condicion:",
+      "doc": "Estructura condicional si."
+    },
+    {
+      "label": "sino",
+      "kind": "Keyword",
+      "detail": "sino:",
+      "doc": "Rama alternativa de un condicional."
+    },
+    {
+      "label": "mientras",
+      "kind": "Keyword",
+      "detail": "mientras condicion:",
+      "doc": "Bucle que se repite mientras la condición sea verdadera."
+    },
+    {
+      "label": "para",
+      "kind": "Keyword",
+      "detail": "para elemento en col:",
+      "doc": "Bucle que recorre una secuencia o rango."
+    },
+    {
+      "label": "en",
+      "kind": "Keyword",
+      "detail": "en",
+      "doc": "Operador de pertenencia en bucles para."
+    },
+    {
+      "label": "funcion",
+      "kind": "Keyword",
+      "detail": "funcion nombre(params):",
+      "doc": "Declara una función en español."
+    },
+    {
+      "label": "devolver",
+      "kind": "Keyword",
+      "detail": "devolver valor",
+      "doc": "Retorna un valor desde una función."
+    },
+    {
+      "label": "romper",
+      "kind": "Keyword",
+      "detail": "romper",
+      "doc": "Termina el bucle actual inmediatamente."
+    },
+    {
+      "label": "continuar",
+      "kind": "Keyword",
+      "detail": "continuar",
+      "doc": "Salta a la siguiente iteración del bucle."
+    },
+    {
+      "label": "cada",
+      "kind": "Keyword",
+      "detail": "cada 1s:",
+      "doc": "Temporizador repetitivo nativo."
+    },
+    {
+      "label": "despues",
+      "kind": "Keyword",
+      "detail": "despues de 1s:",
+      "doc": "Temporizador postergado nativo."
+    },
+    {
+      "label": "detener",
+      "kind": "Keyword",
+      "detail": "detener",
+      "doc": "Detiene un temporizador activo."
+    },
+    {
+      "label": "if",
+      "kind": "Keyword",
+      "detail": "if condition:",
+      "doc": "If conditional statement."
+    },
+    {
+      "label": "else",
+      "kind": "Keyword",
+      "detail": "else:",
+      "doc": "Alternative branch of a conditional."
+    },
+    {
+      "label": "while",
+      "kind": "Keyword",
+      "detail": "while condition:",
+      "doc": "While loop."
+    },
+    {
+      "label": "for",
+      "kind": "Keyword",
+      "detail": "for element in col:",
+      "doc": "For loop over collection."
+    },
+    {
+      "label": "in",
+      "kind": "Keyword",
+      "detail": "in",
+      "doc": "Membership operator in for loops."
+    },
+    {
+      "label": "func",
+      "kind": "Keyword",
+      "detail": "func name(params):",
+      "doc": "Declares a function in English."
+    },
+    {
+      "label": "return",
+      "kind": "Keyword",
+      "detail": "return value",
+      "doc": "Returns a value from function."
+    },
+    {
+      "label": "break",
+      "kind": "Keyword",
+      "detail": "break",
+      "doc": "Terminates loop immediately."
+    },
+    {
+      "label": "continue",
+      "kind": "Keyword",
+      "detail": "continue",
+      "doc": "Jumps to next iteration."
+    },
+    {
+      "label": "every",
+      "kind": "Keyword",
+      "detail": "every 1s:",
+      "doc": "Repetitive native timer."
+    },
+    {
+      "label": "after",
+      "kind": "Keyword",
+      "detail": "after 1s:",
+      "doc": "Delayed single-shot timer."
+    },
+    {
+      "label": "stop",
+      "kind": "Keyword",
+      "detail": "stop",
+      "doc": "Stops active timer."
+    },
+    {
+      "label": "verdad",
+      "kind": "Constant",
+      "detail": "verdad",
+      "doc": "Valor booleano verdadero."
+    },
+    {
+      "label": "falso",
+      "kind": "Constant",
+      "detail": "falso",
+      "doc": "Valor booleano falso."
+    },
+    {
+      "label": "nada",
+      "kind": "Constant",
+      "detail": "nada",
+      "doc": "Valor nulo o vacío."
+    },
+    {
+      "label": "true",
+      "kind": "Constant",
+      "detail": "true",
+      "doc": "Boolean true."
+    },
+    {
+      "label": "false",
+      "kind": "Constant",
+      "detail": "false",
+      "doc": "Boolean false."
+    },
+    {
+      "label": "null",
+      "kind": "Constant",
+      "detail": "null",
+      "doc": "Null value."
+    },
+    {
+      "label": "pi",
+      "kind": "Constant",
+      "detail": "pi = 3.14159...",
+      "doc": "Constante matemática Pi."
+    },
+    {
+      "label": "e",
+      "kind": "Constant",
+      "detail": "e = 2.71828...",
+      "doc": "Constante matemática de Euler."
+    }
+  ],
+  "medio": [
+    {
+      "label": "constante",
+      "kind": "Keyword",
+      "detail": "constante NOMBRE = valor",
+      "doc": "Declara una constante inmutable (Módulo Medio)."
+    },
+    {
+      "label": "const",
+      "kind": "Keyword",
+      "detail": "const NAME = value",
+      "doc": "Declares an immutable constant (Medium Module)."
+    },
+    {
+      "label": "estructura",
+      "kind": "Class",
+      "detail": "estructura Nombre:\n    campo: tipo",
+      "doc": "Declara una estructura con campos tipados (Módulo Medio)."
+    },
+    {
+      "label": "struct",
+      "kind": "Class",
+      "detail": "struct Name:\n    field: type",
+      "doc": "Declares a structure with typed fields (Medium Module)."
+    },
+    {
+      "label": "byte",
+      "kind": "TypeParameter",
+      "detail": "byte (0-255)",
+      "doc": "Tipo de dato entero de un solo byte (Módulo Medio)."
+    },
+    {
+      "label": "xor",
+      "kind": "Function",
+      "detail": "xor(a, b)",
+      "doc": "Operación XOR bit a bit entre dos enteros (Módulo Medio)."
+    },
+    {
+      "label": "hexadecimal",
+      "kind": "Function",
+      "detail": "hexadecimal(n)",
+      "doc": "Convierte un número a cadena hexadecimal (ej. 0xFF)."
+    },
+    {
+      "label": "hex",
+      "kind": "Function",
+      "detail": "hex(n)",
+      "doc": "Converts a number to hexadecimal string (Medium Module)."
+    },
+    {
+      "label": "binario",
+      "kind": "Function",
+      "detail": "binario(n)",
+      "doc": "Convierte un número a cadena binaria (ej. 0b1010)."
+    },
+    {
+      "label": "bin",
+      "kind": "Function",
+      "detail": "bin(n)",
+      "doc": "Converts a number to binary string (Medium Module)."
+    }
+  ],
+  "bajo": [
+    {
+      "label": "reservar",
+      "kind": "Function",
+      "detail": "reservar(bytes)",
+      "doc": "Reserva memoria en el montón simulado (Módulo Bajo)."
+    },
+    {
+      "label": "allocate",
+      "kind": "Function",
+      "detail": "allocate(bytes)",
+      "doc": "Allocates memory in simulated heap (Low Module)."
+    },
+    {
+      "label": "liberar",
+      "kind": "Function",
+      "detail": "liberar(direccion)",
+      "doc": "Libera un bloque de memoria previamente reservado (Módulo Bajo)."
+    },
+    {
+      "label": "free",
+      "kind": "Function",
+      "detail": "free(address)",
+      "doc": "Frees a previously allocated memory block (Low Module)."
+    },
+    {
+      "label": "guardar_entero",
+      "kind": "Function",
+      "detail": "guardar_entero(dir, valor, bytes)",
+      "doc": "Guarda un entero en little-endian en la memoria (Módulo Bajo)."
+    },
+    {
+      "label": "store_int",
+      "kind": "Function",
+      "detail": "store_int(addr, value, bytes)",
+      "doc": "Stores a little-endian integer in memory (Low Module)."
+    },
+    {
+      "label": "cargar_entero",
+      "kind": "Function",
+      "detail": "cargar_entero(dir, bytes)",
+      "doc": "Carga un entero en little-endian desde la memoria (Módulo Bajo)."
+    },
+    {
+      "label": "load_int",
+      "kind": "Function",
+      "detail": "load_int(addr, bytes)",
+      "doc": "Loads a little-endian integer from memory (Low Module)."
+    },
+    {
+      "label": "volcar",
+      "kind": "Function",
+      "detail": "volcar(dir, cantidad)",
+      "doc": "Imprime un volcado hexadecimal de memoria (Módulo Bajo)."
+    },
+    {
+      "label": "dump",
+      "kind": "Function",
+      "detail": "dump(addr, count)",
+      "doc": "Prints a hexadecimal memory dump (Low Module)."
+    },
+    {
+      "label": "empujar",
+      "kind": "Function",
+      "detail": "empujar(byte)",
+      "doc": "Empuja un byte en la pila LIFO (Módulo Bajo)."
+    },
+    {
+      "label": "push",
+      "kind": "Function",
+      "detail": "push(byte)",
+      "doc": "Pushes a byte onto the LIFO stack (Low Module)."
+    },
+    {
+      "label": "sacar",
+      "kind": "Function",
+      "detail": "sacar()",
+      "doc": "Extrae un byte de la cima de la pila LIFO (Módulo Bajo)."
+    },
+    {
+      "label": "pop",
+      "kind": "Function",
+      "detail": "pop()",
+      "doc": "Pops a byte from the top of the LIFO stack (Low Module)."
+    },
+    {
+      "label": "puntero_pila",
+      "kind": "Function",
+      "detail": "puntero_pila()",
+      "doc": "Devuelve la dirección del registro de pila SP (Módulo Bajo)."
+    },
+    {
+      "label": "stack_pointer",
+      "kind": "Function",
+      "detail": "stack_pointer()",
+      "doc": "Returns the stack pointer register SP (Low Module)."
+    },
+    {
+      "label": "memoria",
+      "kind": "Variable",
+      "detail": "memoria[direccion]",
+      "doc": "Arreglo de memoria física simulada para lectura y escritura de bytes (Módulo Bajo)."
+    },
+    {
+      "label": "memory",
+      "kind": "Variable",
+      "detail": "memory[address]",
+      "doc": "Simulated physical memory array for byte read/write (Low Module)."
+    }
+  ]
+}

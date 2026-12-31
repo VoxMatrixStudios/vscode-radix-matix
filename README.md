@@ -5,7 +5,7 @@
 <h1 align="center">Radix Matix for Visual Studio Code</h1>
 
 <p align="center">
-  <strong>Official Visual Studio Code extension for the Radix Matix programming language (<code>.rm</code>).</strong><br>
+  <strong>Official Visual Studio Code extension for the Radix Matix programming language (<code>.rxm</code>).</strong><br>
   <em>Syntax highlighting, bilingual snippets, module-aware coloring, and real-time inline pedagogical diagnostics.</em>
 </p>
 
@@ -27,10 +27,10 @@
 
 ### ✨ Features
 
-- 🎨 **Official Syntax Highlighting:** Full TextMate grammar for `.rm` files, covering keywords, math operators, strings, language headers (`#! es` / `#! en`) and module headers (`#! modulo medio` / `#! modulo bajo`).
+- 🎨 **Official Syntax Highlighting:** Full TextMate grammar for `.rxm` files, covering keywords, math operators, strings, language headers (`#! es` / `#! en`) and module headers (`#! modulo medio` / `#! modulo bajo`).
 - ⚡ **Real-Time Inline Diagnostics (Error Lens style):** Detects syntax and lexical errors as you type, underlines the problem and gives pedagogical advice on how to fix it. Requires the Radix Matix core (see Requirements). Only the first syntax error of a file is shown at a time; level errors (e.g. using `<<` in the high module) are all listed.
 - ⌨️ **Bilingual Snippets:** Quick auto-complete snippets for both Spanish and English workflows.
-- 📁 **Language icon:** Radix Matix icon for `.rm` files (some file-icon themes override it).
+- 📁 **Language icon:** Radix Matix icon for `.rxm` files (some file-icon themes override it).
 - 🔵 **Module-aware highlighting:** Keywords for Medium module (`constante`, `estructura`, `byte`, `xor`) and Low module (`reservar`, `liberar`, `memoria`, `empujar`, `sacar`) are highlighted when their module header is present.
 - 🖋️ **Double or single quotes:** Strings can be written as `"hello"` or `'hello'` (a string closes with the same quote it opened with, so `'she said "hi"'` works). Both are highlighted, and VS Code auto-closes both quotes.
 - 🖋️ **Text with variables (`r"..."` / `r'...'`):** Formatted strings `r"Hello {name}"` and `r'Hello {name}'` are highlighted with embedded expression coloring.
@@ -61,7 +61,7 @@
 
 ### 📦 Installation
 
-Search for **Radix Matix** in the Extensions view (`Ctrl+Shift+X`) or install it from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=VoxMatrixStudios.radix-matix). Then open any `.rm` file.
+Search for **Radix Matix** in the Extensions view (`Ctrl+Shift+X`) or install it from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=VoxMatrixStudios.radix-matix). Then open any `.rxm` file.
 
 ### 🛠️ Requirements
 
@@ -74,7 +74,7 @@ Search for **Radix Matix** in the Extensions view (`Ctrl+Shift+X`) or install it
 
 - **No error underlines?** Check that `radixmatix.corePath` points to the `src` folder (the one with `lexer.py`) and that Python 3.11+ is available.
 - **Snippets don't expand with `Tab`?** Use `Ctrl+Space`, or enable `"editor.tabCompletion": "on"`.
-- **Wrong icon on `.rm` files?** Your file-icon theme (e.g. Material Icon Theme) overrides the language icon.
+- **Wrong icon on `.rxm` files?** Your file-icon theme (e.g. Material Icon Theme) overrides the language icon.
 
 ### 🔗 Links
 
@@ -87,10 +87,10 @@ Search for **Radix Matix** in the Extensions view (`Ctrl+Shift+X`) or install it
 
 ### ✨ Características
 
-- 🎨 **Resaltado de Sintaxis Oficial:** Gramática TextMate completa para archivos `.rm`, con soporte para palabras clave, operadores matemáticos, cadenas de texto, cabeceras bilingües (`#! es` / `#! en`) y cabeceras de módulo (`#! modulo medio` / `#! modulo bajo`).
+- 🎨 **Resaltado de Sintaxis Oficial:** Gramática TextMate completa para archivos `.rxm`, con soporte para palabras clave, operadores matemáticos, cadenas de texto, cabeceras bilingües (`#! es` / `#! en`) y cabeceras de módulo (`#! modulo medio` / `#! modulo bajo`).
 - ⚡ **Diagnósticos en Tiempo Real (Estilo Error Lens):** Detección de errores sintácticos y léxicos mientras escribes, subrayando el problema y mostrando consejos pedagógicos para corregirlos. Requiere el núcleo de Radix Matix (ver Requisitos). Del archivo solo se muestra el primer error de sintaxis a la vez; los errores de nivel (por ejemplo usar `<<` en el módulo alto) sí salen todos.
 - ⌨️ **Snippets Bilingües:** Plantillas rápidas en español y en inglés.
-- 📁 **Ícono del lenguaje:** ícono de Radix Matix para los archivos `.rm` (algunos temas de íconos lo reemplazan).
+- 📁 **Ícono del lenguaje:** ícono de Radix Matix para los archivos `.rxm` (algunos temas de íconos lo reemplazan).
 - 🔵 **Resaltado por módulo:** Las palabras clave del módulo medio (`constante`, `estructura`, `byte`, `xor`) y del módulo bajo (`reservar`, `liberar`, `memoria`, `empujar`, `sacar`) se resaltan cuando está presente la cabecera del módulo.
 - 🖋️ **Comillas dobles o simples:** Los textos se escriben con `"hola"` o `'hola'` (se cierran con la misma comilla con la que se abrieron, así que `'dijo "hola"'` funciona). Ambas se resaltan y VS Code cierra las dos automáticamente.
 - 🖋️ **Texto con variables (`r"..."` / `r'...'`):** Las cadenas formateadas `r"Hola {nombre}"` y `r'Hola {nombre}'` se resaltan con coloreo de expresiones embebidas.
@@ -121,7 +121,7 @@ Escribe el prefijo y presiona `Ctrl+Espacio` (o `Enter` sobre la sugerencia). Pa
 
 ### 📦 Instalación
 
-Busca **Radix Matix** en la vista de Extensiones (`Ctrl+Shift+X`) o instálala desde el [Marketplace](https://marketplace.visualstudio.com/items?itemName=VoxMatrixStudios.radix-matix). Luego abre cualquier archivo `.rm`.
+Busca **Radix Matix** en la vista de Extensiones (`Ctrl+Shift+X`) o instálala desde el [Marketplace](https://marketplace.visualstudio.com/items?itemName=VoxMatrixStudios.radix-matix). Luego abre cualquier archivo `.rxm`.
 
 ### 🛠️ Requisitos
 
@@ -134,7 +134,7 @@ Busca **Radix Matix** en la vista de Extensiones (`Ctrl+Shift+X`) o instálala d
 
 - **¿No ves errores subrayados?** Revisa que `radixmatix.corePath` apunte a la carpeta `src` (la que tiene `lexer.py`) y que haya Python 3.11 o superior.
 - **¿Los snippets no se expanden con `Tab`?** Usa `Ctrl+Espacio`, o activa `"editor.tabCompletion": "on"`.
-- **¿Ícono equivocado en los `.rm`?** Tu tema de íconos (por ejemplo Material Icon Theme) reemplaza el del lenguaje.
+- **¿Ícono equivocado en los `.rxm`?** Tu tema de íconos (por ejemplo Material Icon Theme) reemplaza el del lenguaje.
 
 ### 🔗 Enlaces
 

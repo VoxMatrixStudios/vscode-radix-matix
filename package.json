@@ -1,7 +1,7 @@
 {
   "name": "radix-matix",
   "displayName": "Radix Matix",
-  "description": "Soporte de sintaxis oficial para el lenguaje Radix Matix (.rm)",
+  "description": "Soporte de sintaxis oficial para el lenguaje Radix Matix (.rxm)",
   "version": "2.2.5",
   "publisher": "VoxMatrixStudios",
   "license": "MIT",
@@ -50,7 +50,7 @@
           "rm"
         ],
         "extensions": [
-          ".rm"
+          ".rxm"
         ],
         "configuration": "./language-configuration.json",
         "icon": {
