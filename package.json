@@ -17,6 +17,7 @@
     "radixmatix",
     "radix",
     "rm",
+    "rxm",
     "education",
     "spanish",
     "bilingual",
@@ -47,6 +48,7 @@
         "aliases": [
           "Radix Matix",
           "radixmatix",
+          "rxm",
           "rm"
         ],
         "extensions": [
@@ -62,7 +64,7 @@
     "grammars": [
       {
         "language": "radixmatix",
-        "scopeName": "source.rm",
+        "scopeName": "source.rxm",
         "path": "./syntaxes/radixmatix.tmLanguage.json"
       }
     ],
