@@ -2,6 +2,14 @@
 
 Todos los cambios notables de la extensión se documentan en este archivo.
 
+## [2.3.2] - 2026-12-30
+
+### Cambiado
+
+- Badge del README actualizado a `2.3.2`.
+- Alias y palabra clave `"rxm"` añadidos en `package.json`.
+- `scopeName` y nombres de token de la gramática unificados a `.rxm` (`source.rxm`).
+
 ## [2.3.1] - 2026-12-30
 
 ### Añadido
