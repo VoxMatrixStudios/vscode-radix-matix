@@ -2,6 +2,12 @@
 
 Todos los cambios notables de la extensión se documentan en este archivo.
 
+## [2.3.3] - 2027-01-01
+
+### Cambiado
+
+- Actualizado el ícono SVG de los archivos `.rxm` (`icons/rm-icon.svg`) con el nuevo isotipo de Radix Matix.
+
 ## [2.3.2] - 2026-12-30
 
 ### Cambiado

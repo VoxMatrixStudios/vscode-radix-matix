@@ -1,15 +1,233 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- Símbolo Radical (Raíz cuadrada) en Cian Neón -->
-  <path d="M 6 36 L 14 36 L 23 56 L 31 10 L 58 10" 
-        stroke="#00F0FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  
-  <!-- Letra R estilizada integrada en Azul Eléctrico -->
-  <path d="M 33 22 L 33 52 M 33 22 L 44 22 C 49 22 53 25 53 30 C 53 35 49 38 44 38 L 33 38 M 43 38 L 53 52" 
-        stroke="#00C8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  
-  <!-- Puntos de Matriz dentro de la R -->
-  <circle cx="39" cy="27" r="1.5" fill="#00F0FF"/>
-  <circle cx="45" cy="27" r="1.5" fill="#00F0FF"/>
-  <circle cx="39" cy="33" r="1.5" fill="#00F0FF"/>
-  <circle cx="45" cy="33" r="1.5" fill="#00F0FF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 205 580 465" width="580" height="465">
+  <defs>
+    <!-- Background subtle radial glow -->
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="48%" fx="50%" fy="42%">
+      <stop offset="0%" stop-color="#0E3056" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#0E1D34" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#131313" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Outer neon glow filter for mark -->
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="11" result="blur1"/>
+      <feColorMatrix in="blur1" type="matrix"
+        values="0 0 0 0 0.05
+                0 0 0 0 0.55
+                0 0 0 0 0.98
+                0 0 0 0.52 0" result="coloredBlur"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="blur2"/>
+      <feColorMatrix in="blur2" type="matrix"
+        values="0 0 0 0 0.02
+                0 0 0 0 0.80
+                0 0 0 0 1.0
+                0 0 0 0.34 0" result="tightBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="tightBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Crisp dot glow -->
+    <filter id="dotGlow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Gradients for Radical (âˆš) -->
+    <linearGradient id="sqrtOuterGrad" x1="230" y1="480" x2="740" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05EDF3"/>
+      <stop offset="28%" stop-color="#11B9EC"/>
+      <stop offset="52%" stop-color="#00F6FF"/>
+      <stop offset="78%" stop-color="#0CD9F3"/>
+      <stop offset="100%" stop-color="#228CEB"/>
+    </linearGradient>
+
+    <linearGradient id="sqrtInnerGrad" x1="230" y1="500" x2="740" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#357FF0"/>
+      <stop offset="26%" stop-color="#241E8A"/>
+      <stop offset="54%" stop-color="#2C1380"/>
+      <stop offset="82%" stop-color="#2A127A"/>
+      <stop offset="100%" stop-color="#2640BE"/>
+    </linearGradient>
+
+    <!-- Gradients for R -->
+    <linearGradient id="rOuterGrad" x1="458" y1="310" x2="720" y2="637" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09F2FA"/>
+      <stop offset="38%" stop-color="#0ADCF5"/>
+      <stop offset="70%" stop-color="#1DA1E8"/>
+      <stop offset="100%" stop-color="#2D6CEB"/>
+    </linearGradient>
+
+    <linearGradient id="rInnerGrad" x1="487" y1="340" x2="680" y2="637" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E1C8A"/>
+      <stop offset="35%" stop-color="#270976"/>
+      <stop offset="70%" stop-color="#2F0E7D"/>
+      <stop offset="100%" stop-color="#3646C6"/>
+    </linearGradient>
+
+    <linearGradient id="rimStroke" x1="230" y1="240" x2="745" y2="637" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48F6FF"/>
+      <stop offset="50%" stop-color="#28D4FA"/>
+      <stop offset="100%" stop-color="#418DF8"/>
+    </linearGradient>
+
+    <!-- Matrix Dot Gradients -->
+    <radialGradient id="dotCyan" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#96FEFF"/>
+      <stop offset="52%" stop-color="#1FF2FC"/>
+      <stop offset="100%" stop-color="#06B8DA"/>
+    </radialGradient>
+    <radialGradient id="dotIndigo" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#8395FF"/>
+      <stop offset="52%" stop-color="#4C5EF8"/>
+      <stop offset="100%" stop-color="#2E36B8"/>
+    </radialGradient>
+
+    <!-- Wordmark Gradients -->
+    <linearGradient id="textRadixGrad" x1="183" y1="700" x2="500" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0AFDF9"/>
+      <stop offset="60%" stop-color="#0CECEB"/>
+      <stop offset="100%" stop-color="#0CD1DB"/>
+    </linearGradient>
+    <linearGradient id="textMatixGrad" x1="538" y1="700" x2="840" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15EFF2"/>
+      <stop offset="100%" stop-color="#0BBAD0"/>
+    </linearGradient>
+  </defs>
+  <!-- LOGO MARK -->
+  <g id="logo-mark" filter="url(#neonGlow)">
+
+    <!-- ========== RADICAL SYMBOL (âˆš) ========== -->
+    <g id="radical-symbol">
+      <!-- Inner (lower/right) indigo ribbon -->
+      <path id="sqrt-inner-ribbon"
+        d="M 232 486
+           L 270 486
+           C 286 486, 297 494, 304 510
+           L 348 614
+           L 349 614
+           L 432 318
+           C 444 274, 466 264, 512 264
+           L 744 264
+           C 744 272, 728 289, 700 291
+           L 512 291
+           C 479 291, 466 298, 456 334
+           L 372 622
+           C 366 635, 355 638, 344 638
+           C 334 638, 325 631, 319 618
+           L 280 526
+           C 275 516, 267 512, 256 512
+           L 232 512 Z"
+        fill="url(#sqrtInnerGrad)"
+        stroke="url(#rimStroke)"
+        stroke-width="2.6"
+        stroke-linejoin="round"/>
+
+      <!-- Outer (upper/left) cyan ribbon -->
+      <path id="sqrt-outer-ribbon"
+        d="M 232 458
+           L 282 458
+           C 305 458, 320 470, 329 492
+           L 354 553
+           L 414 316
+           C 429 258, 456 240, 506 240
+           L 745 240
+           C 746 250, 745 258, 742 266
+           L 510 266
+           C 468 266, 449 276, 437 322
+           L 352 606
+           C 350 612, 347 615, 343 615
+           C 339 615, 336 612, 334 606
+           L 302 511
+           C 295 493, 285 486, 268 486
+           L 232 486 Z"
+        fill="url(#sqrtOuterGrad)"
+        stroke="#4FF8FF"
+        stroke-width="2.2"
+        stroke-linejoin="round"/>
+
+      <!-- Right tail highlight edge on top bar -->
+      <path d="M 744 265 C 737 278, 718 289, 698 291"
+        fill="none" stroke="#3DC4FF" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- ========== LETTER R ========== -->
+    <g id="letter-r">
+      <!-- Outer cyan shell of R -->
+      <path id="r-outer-band"
+        d="M 458 320
+           C 458 316, 461 314, 465 314
+           L 604 314
+           C 682 314, 720 356, 720 426
+           C 720 478, 692 516, 639 532
+           C 665 562, 694 601, 718 637
+           L 676 637
+           C 650 600, 622 562, 595 538
+           C 578 541, 560 542, 540 542
+           L 517 542
+           L 517 637
+           L 458 637 Z
+           M 517 368
+           L 517 492
+           L 594 492
+           C 638 492, 663 468, 663 430
+           C 663 392, 638 368, 594 368 Z"
+        fill="url(#rOuterGrad)"
+        fill-rule="evenodd"
+        stroke="#42EEFF"
+        stroke-width="2.4"
+        stroke-linejoin="round"/>
+
+      <!-- Inner dark indigo bevel band of R -->
+      <path id="r-inner-band"
+        d="M 487 341
+           L 600 341
+           C 662 341, 690 374, 690 427
+           C 690 476, 660 508, 608 517
+           C 632 548, 659 592, 684 637
+           L 652 637
+           C 629 596, 603 554, 578 521
+           L 517 521
+           L 517 637
+           L 487 637 Z
+           M 517 368
+           L 517 492
+           L 594 492
+           C 638 492, 663 468, 663 430
+           C 663 392, 638 368, 594 368 Z"
+        fill="url(#rInnerGrad)"
+        fill-rule="evenodd"
+        stroke="#3D9BF8"
+        stroke-width="2.2"
+        stroke-linejoin="round"/>
+
+      <!-- Subtle bevel ridges (clean & continuous) -->
+      <path d="M 487 341 L 487 637" fill="none" stroke="#3CC8FF" stroke-width="2"/>
+      <path d="M 517 521 L 578 521" fill="none" stroke="#3BA0F5" stroke-width="2"/>
+      <path d="M 487 521 L 517 492" fill="none" stroke="#3885EC" stroke-width="1.8"/>
+      <path d="M 608 517 L 639 532" fill="none" stroke="#37A2F5" stroke-width="1.8"/>
+    </g>
+
+    <!-- ========== 3Ã—3 MATRIX DOTS ========== -->
+    <g id="matrix-dots" filter="url(#dotGlow)">
+      <!-- Row 0 -->
+      <circle cx="550" cy="395" r="8.6" fill="url(#dotCyan)"/>
+      <circle cx="586" cy="395" r="8.4" fill="url(#dotIndigo)"/>
+      <circle cx="622" cy="395" r="8.6" fill="url(#dotCyan)"/>
+      <!-- Row 1 -->
+      <circle cx="550" cy="429" r="8.4" fill="url(#dotIndigo)"/>
+      <circle cx="586" cy="429" r="8.6" fill="url(#dotCyan)"/>
+      <circle cx="622" cy="429" r="8.4" fill="url(#dotIndigo)"/>
+      <!-- Row 2 -->
+      <circle cx="550" cy="463" r="8.6" fill="url(#dotCyan)"/>
+      <circle cx="586" cy="463" r="8.4" fill="url(#dotIndigo)"/>
+      <circle cx="622" cy="463" r="8.6" fill="url(#dotCyan)"/>
+    </g>
+
+  </g>
 </svg>
+
